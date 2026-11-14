@@ -20,3 +20,4 @@ JavaScript
 Node.js
 
 Developer: Eduardo Batista da Silva Sousa
+Projeto Acadêmico desenvolvido para disciplina Gestão Ágil
